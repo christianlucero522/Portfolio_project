@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian C. Lucero | Portfolio</title>
+   
+</head>
+<body>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background:#1f2937;
+    color:white;
+    padding:40px 8%;
+}
+
+.header-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.header-text{
+    flex:1;
+    text-align:center;
+}
+
+.header-text h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.header-text p{
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+/* NAV */
+
+nav{
+    display:inline-flex;
+    gap:25px;
+    background:#8b8d95;
+    padding:15px 30px;
+    border-radius:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* IMAGE */
+
+.hero-image{
+    width:280px;
+    height:280px;
+    position:relative;
+    flex-shrink:0;
+}
+
+.hero-image img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid white;
+    transition:.6s;
+}
+
+.formal{
+    opacity:1;
+}
+
+.casual{
+    opacity:0;
+}
+
+.hero-image:hover .formal{
+    opacity:0;
+}
+
+.hero-image:hover .casual{
+    opacity:1;
+}
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h2{
+    font-size:55px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:25px auto;
+    font-size:23px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1f2937;
+    color:white;
+}
+
+/* CARD */
+
+.card{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h2{
+    color:#2563eb;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/* SKILLS */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.skill{
+    background:#2563eb;
+    color:white;
+    padding:35px;
+    text-align:center;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.last{
+    grid-column:2/4;
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#f8f8f8;
+    padding:25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+/* FOOTER */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.header-container{
+    flex-direction:column;
+}
+
+.header-text h1{
+    font-size:38px;
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+.skills{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.last{
+    grid-column:1/-1;
+    justify-self:center;
+    width:250px;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-image{
+    width:220px;
+    height:220px;
+}
+
+.skills{
+    grid-template-columns:1fr;
+}
+
+.last{
+    width:100%;
+}
+
+nav{
+    flex-direction:column;
+}
+
+.hero h2{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+</style>
+
+<header>
+
+    <div class="header-container">
+
+        <div class="hero-image">
+            <img src="image.jpg" class="formal" alt="Christian">
+            <img src="casual.jpg" class="casual" alt="Christian">
+        </div>
+
+        <div class="header-text">
+            <h1>Hi I am Christian C. Lucero</h1>
+
+            <p>Student | Future Web Developer</p>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h2>Hello, I'm Christian 👋</h2>
+
+            <p>
+                I am a passionate student learning HTML, CSS and JavaScript.
+                I enjoy building responsive websites and continuously improving
+                my programming skills.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="about" class="card">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am currently studying Information Technology.
+        I enjoy learning new technologies, designing websites,
+        and building projects that solve real-world problems.
+    </p>
+
+</section>
+
+
+<section id="skills" class="card">
+
+    <h2>Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript <br> (Currently Learning)</h3>
+        </div>
+
+        <div class="skill">
+            <h3>Responsive Design</h3>
+        </div>
+
+        <div class="skill last">
+            <h3>Minor VB.NET Skills</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="projects" class="card">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+
+            <h3>Tourism Website</h3>
+
+            <p>
+                A responsive tourism website created using HTML and CSS.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Car Rental System</h3>
+
+            <p>
+                Built using VB.NET with an MS Access Database.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                A personal portfolio showcasing my skills and projects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="card">
+
+    <h2>Contact</h2>
+
+    <p><strong>Email:</strong> christianlucero522@email.com</p>
+
+    <p><strong>Phone:</strong> +63 905 864 2483</p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Christian C. Lucero | Student Portfolio</p>
+
+</footer>
+
+</body>
+</html>
